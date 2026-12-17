@@ -40,8 +40,8 @@ logging.getLogger("werkzeug").setLevel(logging.CRITICAL)
 # =============================================
 # KONFIGURASI
 # =============================================
-API_ID = 32584214
-API_HASH = "6a59dd69d7e9db9916ff9c07eb237076"
+API_ID = API ID KAMU
+API_HASH = "API HASH KAMU"
 SESSION_NAME = "the_tamers"
 BLACKLIST_FILE = "blacklist.json"
 SETTINGS_FILE = "settings.json"
